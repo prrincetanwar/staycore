@@ -13,7 +13,7 @@ jobs:
           distribution: temurin
           java-version: 21
           cache: maven
-      - run: mvn -B -f backend/pom.xml verify
+      - run: mvn -B -Dapi.version=1.44 -f backend/pom.xml verify
       - uses: actions/setup-node@v4
         with:
           node-version: 22
