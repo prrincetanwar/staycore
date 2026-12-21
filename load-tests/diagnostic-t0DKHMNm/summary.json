@@ -1,0 +1,18 @@
+{
+  "requests_per_second": 401.1185365830612,
+  "p95_ms": 542.7386456,
+  "p99_ms": 747.6354411200011,
+  "unexpected_rate": 0,
+  "conflicts": 5700,
+  "accepted": 20657,
+  "search_p95_ms": 586.6239485499999,
+  "booking_p95_ms": 498.17775839999996,
+  "responses": {
+    "response_history_200": 27154,
+    "response_search_200": 145510,
+    "response_detail_200": 53099,
+    "response_hold_201": 20657,
+    "response_attempt_201": 12895,
+    "response_hold_409": 5700
+  }
+}

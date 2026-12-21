@@ -1,0 +1,47 @@
+k6 exit: 0
+{
+  "requests_per_second": 1375.5939852121878,
+  "p95_ms": 180.15126939999996,
+  "p99_ms": 294.38751168,
+  "unexpected_rate": 0.0002828138325676085,
+  "conflicts": 44989,
+  "accepted": 46388,
+  "search_p95_ms": 162.1173422,
+  "booking_p95_ms": 269.3510654,
+  "responses": {
+    "response_attempt_409": 257,
+    "response_hold_409": 44989,
+    "response_detail_200": 181399,
+    "response_history_200": 96209,
+    "response_hold_201": 46388,
+    "response_attempt_201": 40614,
+    "response_search_200": 498869
+  }
+}
+time="2026-12-15T16:17:39Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 400" source=console
+time="2026-12-15T16:17:44Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 406" source=console
+time="2026-12-15T16:17:53Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 415" source=console
+time="2026-12-15T16:17:57Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 419" source=console
+time="2026-12-15T16:17:57Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 419" source=console
+time="2026-12-15T16:17:58Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 420" source=console
+time="2026-12-15T16:17:59Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 421" source=console
+time="2026-12-15T16:18:07Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 428" source=console
+time="2026-12-15T16:18:11Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 432" source=console
+time="2026-12-15T16:18:22Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 444" source=console
+time="2026-12-15T16:18:26Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 448" source=console
+time="2026-12-15T16:18:46Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 467" source=console
+time="2026-12-15T16:19:03Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 485" source=console
+time="2026-12-15T16:19:10Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 492" source=console
+time="2026-12-15T16:19:27Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 509" source=console
+time="2026-12-15T16:21:57Z" level=warning msg="sample attempt 409 NOT_PAYABLE at second 659" source=console
+NAME                                   IMAGE                             COMMAND                  SERVICE    CREATED          STATUS                      PORTS
+scprobe-1797351019-140169-app1-1       scprobe-1797351019-140169-app1    "java -XX:MaxRAMPerc…"   app1       11 minutes ago   Up 11 minutes (healthy)     
+scprobe-1797351019-140169-app2-1       scprobe-1797351019-140169-app2    "java -XX:MaxRAMPerc…"   app2       11 minutes ago   Up 11 minutes (healthy)     
+scprobe-1797351019-140169-app3-1       scprobe-1797351019-140169-app3    "java -XX:MaxRAMPerc…"   app3       11 minutes ago   Up 11 minutes (healthy)     
+scprobe-1797351019-140169-keygen-1     eclipse-temurin:21-jdk            "/__cacert_entrypoin…"   keygen     11 minutes ago   Exited (0) 11 minutes ago   
+scprobe-1797351019-140169-mailpit-1    axllent/mailpit:latest            "/mailpit"               mailpit    11 minutes ago   Up 11 minutes (healthy)     1025/tcp, 1110/tcp, 127.0.0.1:8025->8025/tcp
+scprobe-1797351019-140169-nginx-1      scprobe-1797351019-140169-nginx   "/docker-entrypoint.…"   nginx      11 minutes ago   Up 11 minutes               127.0.0.1:8080->80/tcp
+scprobe-1797351019-140169-postgres-1   postgres:16-alpine                "docker-entrypoint.s…"   postgres   11 minutes ago   Up 11 minutes (healthy)     5432/tcp
+scprobe-1797351019-140169-rabbit-1     rabbitmq:4-management-alpine      "docker-entrypoint.s…"   rabbit     11 minutes ago   Up 11 minutes (healthy)     4369/tcp, 5671-5672/tcp, 15671/tcp, 15691-15692/tcp, 25672/tcp, 127.0.0.1:15672->15672/tcp
+scprobe-1797351019-140169-redis-1      redis:7-alpine                    "docker-entrypoint.s…"   redis      11 minutes ago   Up 11 minutes (healthy)     6379/tcp
+Final active overlaps: 0

@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+if command -v mvn >/dev/null; then exec mvn "$@"; fi
+url=$(sed -n 's/^distributionUrl=//p' .mvn/wrapper/maven-wrapper.properties)
+dir="$HOME/.m2/staycore"
+if [ ! -x "$dir/apache-maven-3.9.11/bin/mvn" ]; then
+  mkdir -p "$dir"
+  curl -fsSL "$url" -o "$dir/maven.zip"
+  unzip -oq "$dir/maven.zip" -d "$dir"
+fi
+exec "$dir/apache-maven-3.9.11/bin/mvn" "$@"

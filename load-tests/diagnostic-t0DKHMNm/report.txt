@@ -1,0 +1,32 @@
+k6 exit: 99
+{
+  "requests_per_second": 401.1185365830612,
+  "p95_ms": 542.7386456,
+  "p99_ms": 747.6354411200011,
+  "unexpected_rate": 0,
+  "conflicts": 5700,
+  "accepted": 20657,
+  "search_p95_ms": 586.6239485499999,
+  "booking_p95_ms": 498.17775839999996,
+  "responses": {
+    "response_history_200": 27154,
+    "response_search_200": 145510,
+    "response_detail_200": 53099,
+    "response_hold_201": 20657,
+    "response_attempt_201": 12895,
+    "response_hold_409": 5700
+  }
+}
+time="2026-12-15T15:39:56Z" level=error msg="thresholds on metrics 'search_ms' have been crossed"
+
+NAME                                   IMAGE                             COMMAND                  SERVICE    CREATED          STATUS                      PORTS
+scprobe-1797348505-108930-app1-1       scprobe-1797348505-108930-app1    "java -XX:MaxRAMPerc…"   app1       11 minutes ago   Up 11 minutes (healthy)     
+scprobe-1797348505-108930-app2-1       scprobe-1797348505-108930-app2    "java -XX:MaxRAMPerc…"   app2       11 minutes ago   Up 11 minutes (healthy)     
+scprobe-1797348505-108930-app3-1       scprobe-1797348505-108930-app3    "java -XX:MaxRAMPerc…"   app3       11 minutes ago   Up 11 minutes (healthy)     
+scprobe-1797348505-108930-keygen-1     eclipse-temurin:21-jdk            "/__cacert_entrypoin…"   keygen     11 minutes ago   Exited (0) 11 minutes ago   
+scprobe-1797348505-108930-mailpit-1    axllent/mailpit:latest            "/mailpit"               mailpit    11 minutes ago   Up 11 minutes (healthy)     1025/tcp, 1110/tcp, 127.0.0.1:8025->8025/tcp
+scprobe-1797348505-108930-nginx-1      scprobe-1797348505-108930-nginx   "/docker-entrypoint.…"   nginx      11 minutes ago   Up 11 minutes               127.0.0.1:8080->80/tcp
+scprobe-1797348505-108930-postgres-1   postgres:16-alpine                "docker-entrypoint.s…"   postgres   11 minutes ago   Up 11 minutes (healthy)     5432/tcp
+scprobe-1797348505-108930-rabbit-1     rabbitmq:4-management-alpine      "docker-entrypoint.s…"   rabbit     11 minutes ago   Up 11 minutes (healthy)     4369/tcp, 5671-5672/tcp, 15671/tcp, 15691-15692/tcp, 25672/tcp, 127.0.0.1:15672->15672/tcp
+scprobe-1797348505-108930-redis-1      redis:7-alpine                    "docker-entrypoint.s…"   redis      11 minutes ago   Up 11 minutes (healthy)     6379/tcp
+Final active overlaps: 0

@@ -1,0 +1,5 @@
+# Benchmark protocol
+
+No measured values yet. Docker and k6 were unavailable during authoring. Run compare.sh with Bash, Docker Compose v2 and Python 3 on an idle host with ports 8080, 8025 and 15672 free. It writes results-*/report.md plus raw JSON. Both runs start from separate empty databases with 100 rooms. One and three Spring processes share the same machine with PostgreSQL, k6 and Nginx. Pool budget grows from 10 to 30. Limits are off only during this benchmark. Check console thresholds before quoting results. Run several times and vary order to detect warm-up bias.
+
+Each run ramps through 10, 50, 100, 200 and zero VUs over 11 minutes. Approximate mix is 55% searches, 20% detail, 10% holds, 10% history and 5% payment attempts. History replaces a payment attempt if that VU lacks a hold. Attempts do not simulate capture. Contention and inventory exhaustion can inflate cheap conflict responses. Inspect accepted holds as well as p95, errors and conflict count. Final overlap count is a snapshot, not proof about historical states. Only quote measurements after inspecting all outputs.
